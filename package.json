@@ -1,0 +1,13 @@
+{
+  "name": "@doocts/pickup-icons",
+  "version": "1.0.0",
+  "description": "Guitar and bass pickup icons from Pickups (p-ups.com), as SVG.",
+  "license": "CC0-1.0",
+  "files": ["svg"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doocts/pickup-icons.git"
+  },
+  "homepage": "https://p-ups.com/freebies",
+  "keywords": ["guitar", "bass", "pickup", "icons", "svg"]
+}
